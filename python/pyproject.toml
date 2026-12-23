@@ -21,6 +21,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+tdx = ["eltdx==3.4.2"]
+minute = ["baostock==0.9.4", "akshare==1.20.88"]
 dev = [
     "pytest>=8,<10",
     "ruff>=0.5,<1",
